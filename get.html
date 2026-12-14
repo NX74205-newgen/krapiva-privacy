@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Крапива · Nettles</title>
+<meta name="description" content="Спокойная игра: лупи крапиву палкой в деревне у бабушки. A calm game: whack nettles with a stick in a summer village.">
+<meta property="og:title" content="Крапива · Nettles">
+<meta property="og:description" content="Спокойная игра без спешки · A calm game with no rush">
+<meta property="og:image" content="https://nx74205-newgen.github.io/krapiva-privacy/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f7f9f4;color:#1d2a1d;text-align:center}
+main{padding:32px 20px;max-width:420px}
+img{width:128px;height:128px;border-radius:28px;image-rendering:pixelated;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+h1{font-size:1.6rem;margin:.6em 0 .2em}
+p{margin:0 0 1.6em;line-height:1.5}
+a.btn{display:block;margin:12px auto;padding:14px 20px;border-radius:14px;background:#2f6b2f;color:#fff;text-decoration:none;font-weight:600;font-size:1.05rem}
+a.btn.alt{background:#1d2a1d}
+@media (prefers-color-scheme:dark){body{background:#151a14;color:#e3eadf}a.btn.alt{background:#e3eadf;color:#151a14}}
+</style>
+</head>
+<body>
+<main>
+<img src="icon.png" alt="">
+<h1 id="t">Крапива</h1>
+<p id="d">Спокойная игра без спешки. Без рекламы.</p>
+<a class="btn alt" id="ios" href="https://apps.apple.com/app/id6837164896">App Store</a>
+<a class="btn" id="and" href="https://play.google.com/store/apps/details?id=com.crapiva.game">Google Play</a>
+</main>
+<script>
+(function(){
+  var l=(navigator.language||'').toLowerCase();
+  if(!/^(ru|be|uk|kk)/.test(l)){document.documentElement.lang='en';document.getElementById('t').textContent='Nettles';document.getElementById('d').textContent='A calm game with no rush. No ads.';}
+  if(/[?&]stay\b/.test(location.search))return;
+  var ua=navigator.userAgent||'';
+  var ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  var android=/Android/.test(ua);
+  if(ios)location.replace(document.getElementById('ios').href);
+  else if(android)location.replace(document.getElementById('and').href);
+})();
+</script>
+</body>
+</html>
